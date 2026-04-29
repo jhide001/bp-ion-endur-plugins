@@ -1,0 +1,14 @@
+target/
+*.class
+*.jar
+*.war
+*.hprof
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.DS_Store
+Thumbs.db
+logs/
+*.log
